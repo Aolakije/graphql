@@ -30,6 +30,10 @@ body {
   color: var(--text);
   min-height: 100vh;
   line-height: 1.5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
 
 /* ── Header ── */
