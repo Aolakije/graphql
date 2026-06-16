@@ -30,6 +30,9 @@ body {
   color: var(--text);
   min-height: 100vh;
   line-height: 1.5;
+}
+
+body.login-page {
   display: flex;
   justify-content: center;
   align-items: center;
