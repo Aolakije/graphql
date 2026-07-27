@@ -85,20 +85,3 @@ async function getResults() {
   const data = await queryGraphQL(query);
   return data.result;
 }
-document.addEventListener("DOMContentLoaded", async () => {
-  try {
-    const user = await getUser();
-    console.log("User:", user);
-
-    const xp = await getXP();
-    console.log("XP:", xp);
-
-    const auditRatio = await getAuditRatio();
-    console.log("Audit Ratio:", auditRatio);
-
-    const results = await getResults();
-    console.log("Results:", results);
-  } catch (err) {
-    console.error("Error:", err.message);
-  }
-});
